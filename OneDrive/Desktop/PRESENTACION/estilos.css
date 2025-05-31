@@ -1,0 +1,322 @@
+:root {
+  --verde-limon: rgb(230, 255, 0); /* 90% amarillo, 40% cian */
+  --negro: #000;
+  --gris: #444;
+  --blanco: #fff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--blanco);
+  padding: 30px 20px;
+  flex-wrap: nowrap; /* evita que se apilen los elementos */
+}
+
+
+header img {
+  max-width: 680px;
+}
+
+.slogan {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--negro);
+}
+
+
+.logo-slogan {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.botones-header {
+  display: flex;
+  gap: 100px; /* separa los botones */
+  align-items: center;
+  margin-right: 200px; /* mueve los botones hacia la izquierda */
+}
+
+
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:  #c0ea35;
+  padding: 0.5px 30px;
+  flex-wrap: wrap;
+}
+
+.menu {
+  position: relative;
+}
+
+.menu > button {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #111;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 160px;
+  z-index: 999;
+}
+
+.menu:hover .submenu {
+  display: block;
+}
+
+.submenu button, .submenu input {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.submenu .buscador {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.submenu .buscador input {
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+}
+
+.submenu .buscador button {
+  background: var(--verde-limon);
+  border: none;
+  border-radius: 4px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.dropdown {
+  background: var(--negro);
+  color: var(--blanco);
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+}
+
+select {
+  padding: 8px;
+  border-radius: 5px;
+  margin: 10px;
+  border: 1px solid #ccc;
+}
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.carousel-item {
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  width: 180px;
+  height: 200px;
+}
+
+.arrows {
+  font-size: 2rem;
+  color: #888;
+  cursor: pointer;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: var(--verde-limon);
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .botones-header {
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+  }
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .carousel {
+    flex-direction: column;
+  }
+
+  .carousel-item {
+    width: 80%;
+  }
+}
+
+
+
+/* Oscilador de precios para Cojines */
+.cojines-con-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+.cojines-con-slider .dropdown {
+  background-color: var(--negro);
+  color: var(--blanco);
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.price-slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.slider-container {
+  display: flex;
+  gap: 10px;
+}
+
+.slider-container input[type="range"] {
+  -webkitappearance: none;
+  width: 100px;
+  height: 6px;
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.price-values {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price-values span {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--negro);
+}
+
+.search-btn {
+  background-color: var(--verde-limon);
+  border: 1px solid var(--negro);
+  padding: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-btn img {
+  width: 16px;
+  height: 16px;
+}
+
+
+
+.card-carousel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 15px 10px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.card-carousel:hover {
+  transform: scale(1.05);
+}
+
+.card-carousel img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.card-info {
+  background-color: var(--negro);
+  color: var(--blanco);
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card-info h3 {
+  margin: 0;
+  color: var(--verde-limon);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.card-info p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ATELIER - Arte que cuenta historias</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo-slogan">
+      <img src="./img/imagenLogo.png" alt="Logo ATELIER" />
+    </div>
+
+    <div class="botones-header">
+      <div class="menu">
+        <button>Productos ▼</button>
+        <div class="submenu">
+          <button class="dropdown">Decoración ▼</button>
+          <div class="cojines-con-slider">
+            <span class="dropdown">Cojines</span>
+            <div class="price-slider">
+              <div class="slider-container">
+                <input type="range" id="minPrice" min="0" max="500" value="100">
+                <input type="range" id="maxPrice" min="0" max="500" value="300">
+              </div>
+              <div class="price-values">
+                <span id="minVal">100$</span>
+                <span id="maxVal">300$</span>
+                <button class="search-btn">buscar</button>
+              </div>
+            </div>
+          </div>
+          <button class="dropdown">Cosmética ▼</button>
+          <button class="dropdown">Moda ▼</button>
+          <button class="dropdown">Accesorios ▼</button>
+          <button class="dropdown">Alimentos ▼</button>
+        </div>
+      </div>
+
+      <div class="menu">
+        <button>Servicios ▼</button>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <select>
+      <option>Historial de compras</option>
+    </select>
+  </nav>
+
+  <main>
+    <h2>Recomendados para ti</h2>
+    <div class="carousel">
+      <span class="arrows" onclick="prev()">❮</span>
+
+      <div class="carousel-item">
+        <div class="card-carousel">
+          <img src="./img/imagenLogo.png" alt="Producto recomendado">
+          <div class="card-info">
+            <h3>CROCHET</h3>
+            <p>Artesana “Doña Luisa”</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="card-carousel">
+          <img src="./img/imagenLogo.png" alt="Producto recomendado">
+          <div class="card-info">
+            <h3>BORDADO</h3>
+            <p>Artesana “María”</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="card-carousel">
+          <img src="./img/imagenLogo.png" alt="Producto recomendado">
+          <div class="card-info">
+            <h3>MACRAMÉ</h3>
+            <p>Artesano “Carlos”</p>
+          </div>
+        </div>
+      </div>
+
+      <span class="arrows" onclick="next()">❯</span>
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
